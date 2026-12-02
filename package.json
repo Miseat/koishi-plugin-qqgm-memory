@@ -1,6 +1,6 @@
 {
   "name": "@nestim/koishi-plugin-qqgm-memory",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "QQGM 记忆库管理（SQLite）：查看/搜索/新增/删除/迁移；主插件 memoryBackend=sqlite 时共用同一数据库。",
   "main": "index.js",
   "files": ["index.js", "lib", "README.md", "CHANGELOG.md"],
