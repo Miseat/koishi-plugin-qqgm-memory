@@ -1,5 +1,23 @@
 # 更新日志
 
+## 1.1.0
+
+由 `@nestim/koishi-plugin-qqgm-memory` 改名并合并统一数据库。
+
+- 保留原 `memdb` 记忆库管理命令：stats / list / search / add / del / migrate。
+- 新增黑名单表、违禁词/强关键词/白名单词表，按群作用域存储。
+- 主插件 `databaseBackend: qqgm-sqlite` 时，记忆/黑名单/词库统一走本插件。
+- 启动时迁移 `Memory*.md`、`banMember_*.md`、旧记忆 SQLite，不修改原文件。
+- 默认沿用 `data/qqgm-memory.sqlite`，兼容现有 WebUI 记忆页。
+- 监控数据不接入，继续由 qqgm-monitor 独立管理。
+
+## 0.1.0
+
+首个统一数据库版本（已被 1.1.0 合并）。
+
+- 提供可选统一 SQLite 数据库：记忆库、黑名单、违禁词/强关键词/白名单词。
+- 词库按全局 + 分群覆盖保存，保持主插件现有优先级。
+
 ## 1.0.1
 
 - 迁移时解析 `自动归纳 · 分类`，把分类写入 `category`；旧数据重跑 `migrate` 可回填。
